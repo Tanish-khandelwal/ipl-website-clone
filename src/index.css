@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+/* Hide scrollbar for Chrome, Safari and Opera (from our previous step!) */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* This is how we add custom animations in Tailwind v4! */
+@theme {
+  --animate-fadeIn: fadeIn 0.4s ease-out forwards;
+  
+  @keyframes fadeIn {
+    0% {
+      opacity: 0;
+      transform: scale(0.95);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+}
